@@ -1,4 +1,4 @@
-Welcome to the playwithgit wiki!
+# Welcome to the playwithgit wiki worksheet!
 
 ## On github.com : First play on Github.com to understand the need for version control
 
