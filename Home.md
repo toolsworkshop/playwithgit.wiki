@@ -19,13 +19,13 @@ Welcome to the playwithgit wiki!
 * Create a PR request to merge it in.
 * See the changes in master branch.
 * Click on following buttons to see functionality
-*` Branches `
-`* Commits`
-`* Download URL`
-`* Collaborators`
-`* History of files`
-`* master branch → the goal!`
-`* Remove the branch you created.`
+  * Branches
+  * Commits
+  * Download URL
+  * Collaborators
+  * History of files
+  * master branch → the goal!
+  * Remove the branch you created.
 
 
 
@@ -44,16 +44,16 @@ Welcome to the playwithgit wiki!
 * git config --global  user.email "your email"
 * git config --list
 ### Local: Step-05: Initialize a local repo on your laptop using one of the following
-* Using git clone (day1)
-* * Create a new directory
-* * git clone <your_url>
-* Or Initialize a local repo on your laptop using git init (we will do it on day-2)
-* * Create a directory “mygitplay”
-* * git init
-* * git remote add origin <your-url> ( copy the download URL of your repo above)
-* * git pull origin master
-* * Check your folder to see if you got all files from central repository.
-* * See .git created.
+* **Using git clone (day1)**
+  * Create a new directory
+  * git clone <your_url>
+* **Or Initialize a local repo on your laptop using git init (we will do it on day-2)**
+  * Create a directory “mygitplay”
+  * git init
+  * git remote add origin <your-url> ( copy the download URL of your repo above)
+  * git pull origin master
+  * Check your folder to see if you got all files from central repository.
+  * See .git created.
 ### ## Local: Step-06: Learn to make first local change using (git add, git commit, git status) i the local repositories.
 * create a new text file “file3.txt” in the folder.
 * git status; git add file3.txt; git status; git commit -m “my first file” file3.txt
@@ -78,13 +78,13 @@ Welcome to the playwithgit wiki!
 * git pull origin master
 * git merge firstlocalbranch (check that file5.txt is in “master” branch now. Yay!!
 * Repeat merge::
-* * git branch (what branch are you on?)
-* * git checkout firstlocalbranch (Go back to first branch)
-* * edit file5.txt ((use git status, add, commit, status, log commands)
-* * git checkout master (check that edits for file5.txt are not there).
-* * git merge firstlocalbranch (check that edits are there for file5.txt)
-* * git push origin master
-* git branch -d firstlocalbranch (delete the branch)
+  * git branch (what branch are you on?)
+  * git checkout firstlocalbranch (Go back to first branch)
+  * edit file5.txt ((use git status, add, commit, status, log commands)
+  * git checkout master (check that edits for file5.txt are not there).
+  * git merge firstlocalbranch (check that edits are there for file5.txt)
+  * git push origin master
+  * git branch -d firstlocalbranch (delete the branch)
 ## Local:Step-09: Linear development (rebasing : simultaneous changes in multiple branches : master and secondlocalbranch )
 * git branch (what branch are you on?)
 * git checkout master
@@ -103,15 +103,15 @@ Welcome to the playwithgit wiki!
 * git checkout secondlocalbranch
 * git pull --rebase origin master
 ## Local: Step-11: Resets to discard current changes made locally!
-### Various reset options : we use reset to move the local repository and/or staging and/or working directory to a previous commit#
-### git checkout master
-### git pull origin master
-### create a branch “thirdlocalbranch” : git checkout -b “thirdlocalbranch”
-### edit file1.txt
-### git reset --hard origin/master
-### Stage the file1.txt changes by (git add) and repeat the reset command
-### Commit the file1.txt (git commit) and repeat the reset command.
-### Bonus Points : Try the behavior using “soft” reset. Google search 
+* Various reset options : we use reset to move the local repository and/or staging and/or working directory to a previous commit#
+* git checkout master
+* git pull origin master
+* create a branch “thirdlocalbranch” : git checkout -b “thirdlocalbranch”
+* edit file1.txt
+* git reset --hard origin/master
+* Stage the file1.txt changes by (git add) and repeat the reset command
+* Commit the file1.txt (git commit) and repeat the reset command.
+* Bonus Points : Try the behavior using “soft” reset. Google search 
 ### Local: Step-12: Revert a file to a revision
 * git log README.md
 * git reset <commit-sha> README.md
